@@ -5,6 +5,11 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/Footer";
 import logoMF from "@/assets/logo-mf.png";
 import heroImage from "@/assets/hero-contabilidade.jpg";
+import contabilidadeDesk from "@/assets/contabilidade-desk.jpg";
+import recuperacaoTributos from "@/assets/recuperacao-tributos.jpg";
+import bpoFinanceiro from "@/assets/bpo-financeiro.jpg";
+import inssObras from "@/assets/inss-obras.jpg";
+import contabilidadeCompleta from "@/assets/contabilidade-completa.jpg";
 
 const Index = () => {
   const phoneNumber = "5565993133264";
@@ -78,11 +83,20 @@ const Index = () => {
       {/* Sobre Section */}
       <section id="sobre" className="py-20 md:py-28">
         <div className="container mx-auto px-4">
-          <div className="mb-16 text-center">
+          <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">Sobre nós</h2>
             <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
               Referência em soluções contábeis e fiscais especializadas
             </p>
+          </div>
+
+          {/* Imagem destaque da seção Sobre */}
+          <div className="mb-12 overflow-hidden rounded-2xl shadow-lg">
+            <img 
+              src={contabilidadeDesk} 
+              alt="Ambiente de trabalho profissional de contabilidade" 
+              className="h-[400px] w-full object-cover"
+            />
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
@@ -136,57 +150,85 @@ const Index = () => {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-            <Card className="border-primary/10 transition-all hover:shadow-lg hover:-translate-y-1">
-              <CardContent className="p-8 text-center">
-                <div className="mb-6 flex justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
-                    <RefreshCw className="h-8 w-8 text-primary" />
+            <Card className="overflow-hidden border-primary/10 transition-all hover:shadow-lg hover:-translate-y-1">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src={recuperacaoTributos} 
+                  alt="Recuperação de tributos" 
+                  className="h-full w-full object-cover transition-transform hover:scale-105"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <div className="mb-4 flex justify-center">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+                    <RefreshCw className="h-6 w-6 text-primary" />
                   </div>
                 </div>
                 <h3 className="mb-3 text-xl font-semibold text-foreground">Recuperação de tributos</h3>
-                <p className="text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   Identificação e recuperação de valores pagos indevidamente, maximizando a economia tributária da sua empresa.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="border-secondary/10 transition-all hover:shadow-lg hover:-translate-y-1">
-              <CardContent className="p-8 text-center">
-                <div className="mb-6 flex justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-secondary/10">
-                    <TrendingUp className="h-8 w-8 text-secondary" />
+            <Card className="overflow-hidden border-secondary/10 transition-all hover:shadow-lg hover:-translate-y-1">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src={bpoFinanceiro} 
+                  alt="BPO financeiro" 
+                  className="h-full w-full object-cover transition-transform hover:scale-105"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <div className="mb-4 flex justify-center">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-secondary/10">
+                    <TrendingUp className="h-6 w-6 text-secondary" />
                   </div>
                 </div>
                 <h3 className="mb-3 text-xl font-semibold text-foreground">BPO financeiro</h3>
-                <p className="text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   Terceirização especializada de processos financeiros, otimizando recursos e garantindo eficiência operacional.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="border-accent/10 transition-all hover:shadow-lg hover:-translate-y-1">
-              <CardContent className="p-8 text-center">
-                <div className="mb-6 flex justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-accent/10">
-                    <Calculator className="h-8 w-8 text-accent" />
+            <Card className="overflow-hidden border-accent/10 transition-all hover:shadow-lg hover:-translate-y-1">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src={inssObras} 
+                  alt="Redução de INSS de obras" 
+                  className="h-full w-full object-cover transition-transform hover:scale-105"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <div className="mb-4 flex justify-center">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/10">
+                    <Calculator className="h-6 w-6 text-accent" />
                   </div>
                 </div>
                 <h3 className="mb-3 text-xl font-semibold text-foreground">Redução de INSS de obras</h3>
-                <p className="text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   Estratégias especializadas para redução legal de encargos previdenciários em obras de construção civil.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="border-primary/10 transition-all hover:shadow-lg hover:-translate-y-1">
-              <CardContent className="p-8 text-center">
-                <div className="mb-6 flex justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
-                    <FileText className="h-8 w-8 text-primary" />
+            <Card className="overflow-hidden border-primary/10 transition-all hover:shadow-lg hover:-translate-y-1">
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src={contabilidadeCompleta} 
+                  alt="Contabilidade completa" 
+                  className="h-full w-full object-cover transition-transform hover:scale-105"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <div className="mb-4 flex justify-center">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+                    <FileText className="h-6 w-6 text-primary" />
                   </div>
                 </div>
                 <h3 className="mb-3 text-xl font-semibold text-foreground">Contabilidade completa</h3>
-                <p className="text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   Assessoria contábil completa para todos os segmentos, com conformidade legal e gestão estratégica.
                 </p>
               </CardContent>
