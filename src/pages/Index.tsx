@@ -89,7 +89,7 @@ const Index = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="relative mt-16 overflow-hidden bg-gradient-to-br from-primary to-primary/80 py-16 text-primary-foreground sm:mt-20 sm:py-20 md:py-28 lg:py-32">
+      <section className="relative mt-16 overflow-hidden bg-gradient-to-br from-primary to-primary/80 py-20 text-primary-foreground sm:mt-20 sm:py-28 md:py-36 lg:py-44 xl:py-52">
         <div className="absolute inset-0 opacity-10">
           <img src={heroImage} alt="" className="h-full w-full object-cover" />
         </div>
