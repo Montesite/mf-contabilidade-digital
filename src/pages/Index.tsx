@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Phone, MapPin, Clock, Target, Eye, ShieldCheck, Calculator, FileText, TrendingUp, RefreshCw } from "lucide-react";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import Footer from "@/components/Footer";
 import logoMF from "@/assets/logo-mf.png";
 import heroImage from "@/assets/hero-contabilidade.jpg";
 
@@ -302,6 +303,9 @@ const Index = () => {
 
       {/* WhatsApp Floating Button */}
       <WhatsAppButton />
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };
